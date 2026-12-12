@@ -18,6 +18,7 @@ const navigation = [
   { name: "Experience", link: "#experience" },
   { name: "Projects", link: "#projects" },
   { name: "Skills", link: "#skills" },
+  { name: "Certifications", link: "#certifications" },
 ];
 
 function Navbar() {
@@ -112,7 +113,7 @@ function Hero() {
               Thiruvallur, Tamil Nadu
             </span>
 
-            <a href="mailto:guruaravind2006@gmail.com">
+            <a href="mailto:guruaravind319@gmail.com">
               <Mail size={15} />
               Email
             </a>
@@ -171,11 +172,27 @@ function About() {
             </p>
 
             <p>
-              Through a one-month internship at State
-              Bank of India, I gained practical exposure
-              to banking operations, customer service,
-              account handling and financial documentation.
-            </p>
+  Through an internship at State Bank of India,
+  I gained practical exposure to customer service,
+  account-related activities, banking documentation
+  and daily branch operations.
+</p>
+
+<p>
+  At NIPL Engineering Private Limited, I gained
+  experience in purchase and sales invoices,
+  export documentation, freight transactions
+  and petty cash management.
+</p>
+
+<p>
+  I have also conducted financial literacy
+  sessions for students, promoting awareness
+  about the importance of saving and investment.
+  This experience strengthened my communication
+  and presentation skills.
+</p>
+
 
             <p>
               I am eager to apply my knowledge,
@@ -206,7 +223,7 @@ function About() {
               <span>03</span>
               <div>
                 <h4>Experience</h4>
-                <p>Banking Internship – SBI</p>
+                <p>Internships – SBI & NIPL</p>
               </div>
             </div>
 
@@ -275,6 +292,7 @@ function Education() {
 }
 
 
+
 function Experience() {
   return (
     <section className="experience-section" id="experience">
@@ -292,40 +310,66 @@ function Experience() {
           </p>
         </div>
 
+        {/* SBI Internship */}
         <div className="experience-card">
           <div className="experience-top">
             <div>
-              <span className="experience-type">
-                INTERNSHIP
-              </span>
-              <h3>State Bank of India</h3>
+              <span className="experience-type">INTERNSHIP</span>
+              <h3>State Bank of India (SBI)</h3>
               <h4>Banking Intern</h4>
             </div>
-
             <span className="experience-duration">
               22 March – 22 April 2026
             </span>
           </div>
 
           <p className="experience-description">
-            Completed a 30-day internship gaining
-            practical exposure to banking operations
-            and day-to-day branch activities.
+            Gained practical exposure to customer service,
+            account-related activities, banking documentation
+            and daily branch operations.
           </p>
 
           <h5>Key Learning Areas</h5>
-
           <ul className="experience-list">
-            <li>Banking operations and branch processes</li>
-            <li>Customer service and account handling</li>
-            <li>Banking documentation and record management</li>
-            <li>Professional communication and teamwork</li>
+            <li>Customer service and account-related activities</li>
+            <li>Banking documentation</li>
+            <li>Daily branch operations</li>
+          </ul>
+        </div>
+
+        {/* NIPL Internship */}
+        <div className="experience-card">
+          <div className="experience-top">
+            <div>
+              <span className="experience-type">INTERNSHIP</span>
+              <h3>NIPL Engineering Private Limited</h3>
+              <h4>Intern</h4>
+            </div>
+            <span className="experience-duration">
+              1 November – 22 November 2026
+            </span>
+          </div>
+
+          <p className="experience-description">
+            Gained practical experience in purchase and sales
+            invoices, export documentation, freight transactions
+            and petty cash management.
+          </p>
+
+          <h5>Key Learning Areas</h5>
+          <ul className="experience-list">
+            <li>Purchase and sales invoice processing</li>
+            <li>Export documentation</li>
+            <li>Freight transactions</li>
+            <li>Petty cash management</li>
           </ul>
         </div>
       </div>
     </section>
   );
 }
+
+
 
 
 function Skills() {
@@ -340,52 +384,117 @@ function Skills() {
             My <span>Skills</span>
           </h2>
           <p>
-            A combination of technical knowledge
-            and professional strengths.
+            A combination of accounting knowledge,
+            banking experience and professional strengths.
           </p>
         </div>
 
         <div className="skills-grid">
           <div className="skill-card">
             <span className="skill-number">01</span>
-            <h3>Accounting Software</h3>
+            <h3>Accounting & Finance</h3>
             <ul>
-              <li>Tally ERP</li>
-              <li>Tally Prime</li>
+              <li>Tally ERP & Tally Prime</li>
+              <li>Invoice Management</li>
+              <li>Day-to-Day Accounts</li>
             </ul>
           </div>
 
           <div className="skill-card">
             <span className="skill-number">02</span>
-            <h3>Office Applications</h3>
+            <h3>Banking Operations</h3>
             <ul>
-              <li>MS Excel</li>
-              <li>MS Word</li>
-              <li>MS PowerPoint</li>
+              <li>KYC Documentation</li>
+              <li>Account Opening</li>
+              <li>Deposits & Withdrawals</li>
+              <li>Cash Handling Basics</li>
             </ul>
           </div>
 
           <div className="skill-card">
             <span className="skill-number">03</span>
-            <h3>Professional Skills</h3>
+            <h3>Customer Service</h3>
             <ul>
-              <li>Communication</li>
-              <li>Analytical Thinking</li>
-              <li>Teamwork & Collaboration</li>
-              <li>Time Management</li>
-              <li>Problem-Solving</li>
+              <li>Customer Handling</li>
+              <li>Query Resolution</li>
+              <li>Grievance Redressal</li>
+              <li>Relationship Building</li>
             </ul>
           </div>
 
           <div className="skill-card">
             <span className="skill-number">04</span>
-            <h3>Personal Strengths</h3>
+            <h3>Technical Tools</h3>
             <ul>
-              <li>Adaptability</li>
-              <li>Attention to Detail</li>
-              <li>Initiative & Leadership</li>
-              <li>Willingness to Learn</li>
+              <li>Advanced Microsoft Excel</li>
+              <li>Microsoft Word</li>
+              <li>Microsoft PowerPoint</li>
             </ul>
+          </div>
+
+          <div className="skill-card">
+            <span className="skill-number">05</span>
+            <h3>Professional Skills</h3>
+            <ul>
+              <li>Communication & Active Listening</li>
+              <li>Presentation Skills</li>
+              <li>Teamwork</li>
+              <li>Time Management</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+
+function Certifications() {
+  return (
+    <section className="skills-section" id="certifications">
+      <div className="skills-container">
+        <div className="skills-heading">
+          <span className="section-label">
+            ACHIEVEMENTS & QUALIFICATIONS
+          </span>
+          <h2>
+            My <span>Certifications</span>
+          </h2>
+          <p>
+            Professional training and certifications
+            supporting my knowledge and skills.
+          </p>
+        </div>
+
+        <div className="skills-grid">
+          <div className="skill-card">
+            <span className="skill-number">01</span>
+            <h3>Financial Literacy</h3>
+            <p>Financial Literacy Course for Bharat – NISM (a SEBI initiative)</p>
+          </div>
+
+          <div className="skill-card">
+            <span className="skill-number">02</span>
+            <h3>Tally Certification</h3>
+            <p>Tally ERP and Tally Prime certification in accounting and invoicing.</p>
+          </div>
+
+          <div className="skill-card">
+            <span className="skill-number">03</span>
+            <h3>Advanced Excel</h3>
+            <p>Advanced Microsoft Excel for data handling, formulas and reporting.</p>
+          </div>
+
+          <div className="skill-card">
+            <span className="skill-number">04</span>
+            <h3>Microsoft Office</h3>
+            <p>Training in Microsoft Word, Excel and PowerPoint.</p>
+          </div>
+
+          <div className="skill-card">
+            <span className="skill-number">05</span>
+            <h3>Internship Certificates</h3>
+            <p>State Bank of India and NIPL Engineering Private Limited.</p>
           </div>
         </div>
       </div>
@@ -463,8 +572,8 @@ function Contact() {
             </div>
             <div>
               <h3>Email</h3>
-              <a href="mailto:guruaravind2006@gmail.com">
-                guruaravind2006@gmail.com
+              <a href="mailto:guruaravind319@gmail.com">
+                guruaravind319@gmail.com
               </a>
             </div>
           </div>
@@ -608,7 +717,8 @@ function App() {
         <Experience />
         <Projects />
         <Skills />
-        <Languages />
+<Certifications />
+<Languages />
         <Contact />
       </main>
       
